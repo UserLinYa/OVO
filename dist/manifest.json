@@ -9,41 +9,41 @@
     "dist/groups/卫视频道.m3u",
     "speed_report.txt"
   ],
-  "generated_at": "2026-12-04T11:57:47+08:00",
+  "generated_at": "2026-12-04T22:27:59+08:00",
   "groups": [
     {
       "channels": 16,
       "name": "央视频道",
-      "sources": 77
+      "sources": 78
     },
     {
       "channels": 33,
       "name": "卫视频道",
-      "sources": 141
+      "sources": 142
     }
   ],
-  "playlist_updated_at": "2026-12-04T11:57:47+08:00",
-  "sources": 218,
+  "playlist_updated_at": "2026-12-04T22:27:59+08:00",
+  "sources": 220,
   "stats": {
-    "cache_hits": 0,
-    "cache_skips": 0,
+    "cache_hits": 308,
+    "cache_skips": 49,
     "channels_known": 54,
     "channels_selected": 49,
-    "dropped_dead": 843,
+    "dropped_dead": 879,
     "duplicate_sources": 0,
     "files": 3,
-    "filtered_sources": 721,
+    "filtered_sources": 561,
     "groups": {
       "卫视频道": 33,
       "央视频道": 16
     },
-    "probe_failed": 71,
-    "probe_ok": 308,
-    "probes_planned": 379,
-    "probes_run": 379,
-    "raw_sources": 1157,
-    "sources_selected": 218,
-    "valid_sources": 436,
+    "probe_failed": 192,
+    "probe_ok": 38,
+    "probes_planned": 230,
+    "probes_run": 230,
+    "raw_sources": 952,
+    "sources_selected": 220,
+    "valid_sources": 391,
     "warnings": []
   },
   "version": 1
