@@ -1,36 +1,50 @@
 {
-  "channels": 0,
+  "channels": 49,
   "epg_url": "https://live.fanmingming.cn/e.xml",
   "files": [
     "dist/playlist.m3u",
     "dist/iptv.txt",
     "itvlist.txt",
+    "dist/groups/央视频道.m3u",
+    "dist/groups/卫视频道.m3u",
     "speed_report.txt"
   ],
-  "generated_at": "2026-12-11T10:24:30+08:00",
-  "groups": [],
-  "playlist_updated_at": "2026-12-11T10:24:30+08:00",
-  "sources": 0,
+  "generated_at": "2026-12-12T19:07:43+08:00",
+  "groups": [
+    {
+      "channels": 16,
+      "name": "央视频道",
+      "sources": 75
+    },
+    {
+      "channels": 33,
+      "name": "卫视频道",
+      "sources": 136
+    }
+  ],
+  "playlist_updated_at": "2026-12-12T19:07:43+08:00",
+  "sources": 211,
   "stats": {
-    "cache_hits": 315,
-    "cache_skips": 50,
+    "cache_hits": 0,
+    "cache_skips": 245,
     "channels_known": 54,
-    "channels_selected": 0,
-    "dropped_dead": 1183,
+    "channels_selected": 49,
+    "dropped_dead": 750,
     "duplicate_sources": 0,
     "files": 3,
-    "filtered_sources": 652,
-    "groups": {},
-    "probe_failed": 246,
-    "probe_ok": 0,
-    "probes_planned": 246,
-    "probes_run": 246,
-    "raw_sources": 1002,
-    "sources_selected": 0,
-    "valid_sources": 350,
-    "warnings": [
-      "本轮没有可用频道"
-    ]
+    "filtered_sources": 592,
+    "groups": {
+      "卫视频道": 33,
+      "央视频道": 16
+    },
+    "probe_failed": 98,
+    "probe_ok": 268,
+    "probes_planned": 366,
+    "probes_run": 366,
+    "raw_sources": 914,
+    "sources_selected": 211,
+    "valid_sources": 322,
+    "warnings": []
   },
   "version": 1
 }
