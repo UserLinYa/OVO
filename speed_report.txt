@@ -1,5 +1,5 @@
 # 频道播放源流畅度报告（按流畅度评分从高到低，已包含持续码率/抖动/停顿/首帧/历史可靠性）
-# 生成时间: 26/12/18-10:50:50（北京时间）
+# 生成时间: 26/12/18-17:15:29（北京时间）
 # 频道	分组	排名	流畅度	有效码率(kbps)	平均(kbps)	抖动CV	停顿	首帧(ms)	采样(bytes)	方式	清晰度	地址
 CCTV1	央视频道	1	40.3	2884.1	4197.9	0.00	0	1256	393216	hls	-	http://114.241.110.52:85/tsfile/live/1/1001_1.m3u8?key=txiptv
 CCTV1	央视频道	2	12.9	785.6	697.7	0.69	1	1244	262144	hls	-	http://120.196.235.42:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -65,7 +65,7 @@ CCTV13	央视频道	1	37.8	2695.0	4199.7	0.00	0	1253	393216	hls	-	http://114.241
 CCTV13	央视频道	2	15.9	522.1	653.9	0.88	2	1272	245760	hls	-	http://120.196.235.42:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13	央视频道	3	15.1	154.1	308.1	0.00	0	5784	32768	hls	-	http://49.234.31.101:7316/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13	央视频道	4	15.2	26.2	52.3	0.00	0	3207	32768	hls	-	http://61.136.172.236:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13	央视频道	5	10.2	593.2	794.0	0.66	4	1712	327680	hls	-	http://1.198.67.15:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV13	央视频道	5	10.8	647.7	807.0	0.92	1	1201	327680	hls	-	http://106.115.27.176:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV14	央视频道	1	63.7	5248.9	4156.1	0.00	0	1267	393216	hls	-	http://114.241.110.52:85/tsfile/live/14/1014_1.m3u8?key=txiptv
 CCTV14	央视频道	2	18.3	1105.4	1443.2	0.44	0	2552	393216	hls	-	http://1.198.67.15:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV14	央视频道	3	13.5	778.5	774.1	0.53	1	1269	294912	hls	-	http://120.196.235.42:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -99,12 +99,12 @@ CCTV17	央视频道	4	6.3	41.5	740.1	1.75	1	6342	360448	hls	-	http://106.115.27.
 东南卫视	卫视频道	2	16.6	791.9	1057.7	0.41	0	2008	393216	hls	-	http://120.196.235.42:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视	卫视频道	3	13.4	174.9	225.8	0.28	0	1852	98304	hls	-	http://106.115.27.176:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视	卫视频道	4	12.4	104.5	152.7	0.40	0	2134	81920	hls	-	http://61.136.172.236:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-东南卫视	卫视频道	5	5.7	99.7	554.8	1.57	3	1271	294912	hls	-	http://106.115.27.134:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+东南卫视	卫视频道	5	8.0	57.1	166.4	0.88	1	2464	65536	hls	-	http://49.234.31.101:7316/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江卫视	卫视频道	1	62.9	5154.5	4165.9	0.00	0	1248	393216	hls	-	http://114.241.110.52:85/tsfile/live/27/1027_1.m3u8?key=txiptv
 浙江卫视	卫视频道	2	16.9	1382.1	1770.3	0.80	0	2540	393216	hls	-	http://106.115.27.176:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江卫视	卫视频道	3	14.9	1309.2	1253.0	0.94	1	1272	393216	hls	-	http://120.196.235.42:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江卫视	卫视频道	4	12.2	164.8	187.9	0.51	0	2891	81920	hls	-	http://61.136.172.236:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-浙江卫视	卫视频道	5	8.1	86.9	141.1	0.72	1	3418	81920	hls	-	http://49.234.31.101:7316/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
+浙江卫视	卫视频道	5	10.2	109.8	173.6	0.49	0	5017	65536	hls	-	http://106.115.27.134:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视	卫视频道	1	64.5	5306.1	4173.8	0.00	0	1250	393216	hls	-	http://114.241.110.52:85/tsfile/live/45/1045_1.m3u8?key=txiptv
 广东卫视	卫视频道	2	16.5	508.4	627.1	0.21	0	1293	245760	hls	-	http://120.196.235.42:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视	卫视频道	3	13.6	977.2	1129.7	0.49	2	1757	393216	hls	-	http://1.198.67.15:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -134,12 +134,12 @@ CCTV17	央视频道	4	6.3	41.5	740.1	1.75	1	6342	360448	hls	-	http://106.115.27.
 深圳卫视	卫视频道	2	14.7	54.2	81.5	0.02	0	2130	49152	hls	-	http://106.115.27.176:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视	卫视频道	3	13.7	784.8	783.8	0.51	1	1265	294912	hls	-	http://120.196.235.42:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视	卫视频道	4	14.1	88.4	138.3	0.11	0	4470	49152	hls	-	http://61.136.172.236:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-深圳卫视	卫视频道	5	10.0	449.5	518.2	0.57	4	1600	196608	hls	-	http://1.198.67.15:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+深圳卫视	卫视频道	5	11.7	81.6	136.2	0.45	0	1462	65536	hls	-	http://49.234.31.101:7316/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视	卫视频道	1	91.6	2886.1	4213.1	0.00	0	1261	393216	hls	-	http://114.241.110.52:85/tsfile/live/36/1036_1.m3u8?key=txiptv
 四川卫视	卫视频道	2	13.9	120.8	166.4	0.21	0	1590	65536	hls	-	http://61.136.172.236:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-四川卫视	卫视频道	3	10.8	462.0	510.8	0.59	2	1277	212992	hls	-	http://120.196.235.42:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
-四川卫视	卫视频道	4	10.2	580.9	820.2	0.70	3	2124	327680	hls	-	http://1.198.67.15:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-四川卫视	卫视频道	5	9.7	491.6	686.4	0.96	1	1615	278528	hls	-	http://49.234.31.101:7316/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
+四川卫视	卫视频道	3	12.9	504.6	580.2	0.34	0	3176	229376	hls	-	http://106.115.27.176:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+四川卫视	卫视频道	4	10.8	462.0	510.8	0.59	2	1277	212992	hls	-	http://120.196.235.42:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
+四川卫视	卫视频道	5	10.2	580.9	820.2	0.70	3	2124	327680	hls	-	http://1.198.67.15:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视	卫视频道	1	92.5	131072.0	131072.0	0.00	0	7273	16384	hls	-	http://106.115.27.176:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视	卫视频道	2	92.8	131072.0	131072.0	0.00	0	8390	16384	hls	-	http://49.234.31.101:7316/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视	卫视频道	3	29.7	1887.4	4081.6	0.00	0	1275	393216	hls	-	http://114.241.110.52:85/tsfile/live/44/1044_1.m3u8?key=txiptv
@@ -154,7 +154,7 @@ CCTV17	央视频道	4	6.3	41.5	740.1	1.75	1	6342	360448	hls	-	http://106.115.27.
 河南卫视	卫视频道	2	14.2	28.4	56.8	0.00	0	5133	32768	hls	-	http://49.234.31.101:7316/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视	卫视频道	3	13.0	114.6	179.1	0.35	0	1336	81920	hls	-	http://61.136.172.236:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视	卫视频道	4	10.0	561.6	653.6	0.62	6	1714	278528	hls	-	http://1.198.67.15:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-河南卫视	卫视频道	5	6.2	100.9	610.3	1.51	2	1265	294912	hls	-	http://106.115.27.134:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+河南卫视	卫视频道	5	6.5	182.3	532.4	1.11	2	1200	262144	hls	-	http://106.115.27.176:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视	卫视频道	1	61.5	5055.2	4132.6	0.00	0	1254	393216	hls	-	http://114.241.110.52:85/tsfile/live/40/1040_1.m3u8?key=txiptv
 湖北卫视	卫视频道	2	22.3	519.7	518.6	0.43	0	1575	196608	hls	-	http://106.115.27.176:9901/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视	卫视频道	3	12.7	393.8	551.1	1.04	1	2311	212992	hls	-	http://106.115.27.134:9901/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -169,7 +169,7 @@ CCTV17	央视频道	4	6.3	41.5	740.1	1.75	1	6342	360448	hls	-	http://106.115.27.
 黑龙江卫视	卫视频道	2	53.1	4512.9	3855.5	0.00	0	1266	376832	hls	-	http://106.115.27.176:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视	卫视频道	3	12.8	775.0	654.0	0.49	2	1277	278528	hls	-	http://120.196.235.42:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视	卫视频道	4	8.3	349.5	608.2	0.83	5	2170	229376	hls	-	http://1.198.67.15:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-黑龙江卫视	卫视频道	5	7.4	274.8	745.3	1.36	2	1273	393216	hls	-	http://106.115.27.134:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+黑龙江卫视	卫视频道	5	8.0	56.0	174.2	0.88	1	2152	65536	hls	-	http://49.234.31.101:7316/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林卫视	卫视频道	1	63.2	5201.0	4181.0	0.00	0	1250	393216	hls	-	http://114.241.110.52:85/tsfile/live/47/1047_1.m3u8?key=txiptv
 吉林卫视	卫视频道	2	13.8	439.6	469.9	0.23	0	2053	180224	hls	-	http://120.196.235.42:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林卫视	卫视频道	3	13.9	380.5	424.3	0.26	0	3180	163840	hls	-	http://49.234.31.101:7316/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -187,7 +187,7 @@ CCTV17	央视频道	4	6.3	41.5	740.1	1.75	1	6342	360448	hls	-	http://106.115.27.
 山东卫视	卫视频道	2	20.9	1027.2	1041.2	0.14	0	1251	393216	hls	-	http://120.196.235.42:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
 山东卫视	卫视频道	3	13.7	517.0	540.3	0.44	0	2354	212992	hls	-	http://106.115.27.134:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 山东卫视	卫视频道	4	12.9	324.6	382.9	0.52	0	1557	147456	hls	-	http://106.115.27.176:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-山东卫视	卫视频道	5	8.4	39.1	101.0	0.86	1	3169	65536	hls	-	http://61.136.172.236:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+山东卫视	卫视频道	5	8.0	52.5	156.0	0.90	1	2145	65536	hls	-	http://49.234.31.101:7316/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
 山西卫视	卫视频道	1	95.5	5043.7	4128.8	0.00	0	1265	393216	hls	-	http://114.241.110.52:85/tsfile/live/49/1049_1.m3u8?key=txiptv
 山西卫视	卫视频道	2	59.6	2115.5	1803.3	0.75	0	1270	393216	hls	-	http://106.115.27.176:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 山西卫视	卫视频道	3	20.6	663.9	721.3	0.67	1	1268	278528	hls	-	http://120.196.235.42:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -197,8 +197,8 @@ CCTV17	央视频道	4	6.3	41.5	740.1	1.75	1	6342	360448	hls	-	http://106.115.27.
 重庆卫视	卫视频道	1	60.2	4925.8	4088.1	0.00	0	1286	393216	hls	-	http://114.241.110.52:85/tsfile/live/42/1042_1.m3u8?key=txiptv
 重庆卫视	卫视频道	2	13.5	86.7	121.1	0.22	0	1599	65536	hls	-	http://61.136.172.236:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视	卫视频道	3	13.0	618.9	681.3	0.20	4	1883	262144	hls	-	http://1.198.67.15:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-重庆卫视	卫视频道	4	10.1	72.5	170.2	0.66	0	4256	49152	hls	-	http://49.234.31.101:7316/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
-重庆卫视	卫视频道	5	9.4	207.0	460.1	0.92	1	1269	180224	hls	-	http://120.196.235.42:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
+重庆卫视	卫视频道	4	11.9	112.4	174.2	0.47	0	1844	65536	hls	-	http://106.115.27.134:9901/tsfile/live/faacts/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+重庆卫视	卫视频道	5	10.1	72.5	170.2	0.66	0	4256	49152	hls	-	http://49.234.31.101:7316/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 陕西卫视	卫视频道	1	95.5	5088.2	4143.9	0.00	0	1267	393216	hls	-	http://114.241.110.52:85/tsfile/live/48/1048_1.m3u8?key=txiptv
 陕西卫视	卫视频道	2	24.0	520.7	649.7	0.28	0	1265	245760	hls	-	http://120.196.235.42:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 陕西卫视	卫视频道	3	19.0	1311.7	1311.3	0.32	0	3603	327680	hls	-	http://106.115.27.176:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -206,8 +206,9 @@ CCTV17	央视频道	4	6.3	41.5	740.1	1.75	1	6342	360448	hls	-	http://106.115.27.
 陕西卫视	卫视频道	5	8.3	486.3	752.2	1.05	2	1245	344064	hls	-	http://106.115.27.134:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 云南卫视	卫视频道	1	49.8	1870.1	1775.1	0.67	1	1254	393216	hls	-	http://114.241.110.52:85/tsfile/live/33/1033_1.m3u8?key=txiptv
 云南卫视	卫视频道	2	20.9	950.3	1052.2	0.98	3	1276	393216	hls	-	http://106.115.27.134:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-云南卫视	卫视频道	3	14.7	115.7	158.9	0.22	0	1608	81920	hls	-	http://106.115.27.176:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-云南卫视	卫视频道	4	10.6	750.6	946.6	0.71	4	2173	360448	hls	-	http://1.198.67.15:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+云南卫视	卫视频道	3	16.1	596.7	1023.7	0.98	2	1430	393216	hls	-	http://49.234.31.101:7316/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
+云南卫视	卫视频道	4	14.7	115.7	158.9	0.22	0	1608	81920	hls	-	http://106.115.27.176:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+云南卫视	卫视频道	5	10.6	750.6	946.6	0.71	4	2173	360448	hls	-	http://1.198.67.15:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 甘肃卫视	卫视频道	1	90.8	131072.0	131072.0	0.00	0	9364	16384	hls	-	http://49.234.31.101:7316/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 西藏卫视	卫视频道	1	90.7	131072.0	131072.0	0.00	0	9764	16384	hls	-	http://49.234.31.101:7316/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
 西藏卫视	卫视频道	2	23.0	516.9	594.1	0.38	0	1261	229376	hls	-	http://120.196.235.42:9901/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
