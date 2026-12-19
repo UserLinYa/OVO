@@ -19,31 +19,31 @@
     {
       "channels": 33,
       "name": "卫视频道",
-      "sources": 137
+      "sources": 136
     }
   ],
   "playlist_updated_at": "2026-12-20T02:58:04+08:00",
-  "sources": 216,
+  "sources": 215,
   "stats": {
-    "cache_hits": 27,
-    "cache_skips": 621,
+    "cache_hits": 273,
+    "cache_skips": 628,
     "channels_known": 54,
     "channels_selected": 49,
-    "dropped_dead": 852,
+    "dropped_dead": 871,
     "duplicate_sources": 0,
-    "files": 2,
-    "filtered_sources": 33,
+    "files": 3,
+    "filtered_sources": 692,
     "groups": {
       "卫视频道": 33,
       "央视频道": 16
     },
-    "probe_failed": 126,
-    "probe_ok": 249,
-    "probes_planned": 375,
-    "probes_run": 375,
-    "raw_sources": 82,
-    "sources_selected": 216,
-    "valid_sources": 49,
+    "probe_failed": 225,
+    "probe_ok": 0,
+    "probes_planned": 225,
+    "probes_run": 225,
+    "raw_sources": 1047,
+    "sources_selected": 215,
+    "valid_sources": 355,
     "warnings": []
   },
   "version": 1
