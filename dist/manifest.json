@@ -26,24 +26,24 @@
   "sources": 215,
   "stats": {
     "cache_hits": 273,
-    "cache_skips": 628,
+    "cache_skips": 850,
     "channels_known": 54,
     "channels_selected": 49,
-    "dropped_dead": 871,
+    "dropped_dead": 874,
     "duplicate_sources": 0,
-    "files": 3,
-    "filtered_sources": 692,
+    "files": 2,
+    "filtered_sources": 33,
     "groups": {
       "卫视频道": 33,
       "央视频道": 16
     },
-    "probe_failed": 225,
+    "probe_failed": 6,
     "probe_ok": 0,
-    "probes_planned": 225,
-    "probes_run": 225,
-    "raw_sources": 1047,
+    "probes_planned": 6,
+    "probes_run": 6,
+    "raw_sources": 82,
     "sources_selected": 215,
-    "valid_sources": 355,
+    "valid_sources": 49,
     "warnings": []
   },
   "version": 1
