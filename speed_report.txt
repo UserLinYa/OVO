@@ -1,5 +1,5 @@
 # 频道播放源流畅度报告（按流畅度评分从高到低，已包含持续码率/抖动/停顿/首帧/历史可靠性）
-# 生成时间: 26/12/28-01:51:45（北京时间）
+# 生成时间: 26/12/28-05:38:24（北京时间）
 # 频道	分组	排名	流畅度	有效码率(kbps)	平均(kbps)	抖动CV	停顿	首帧(ms)	采样(bytes)	方式	清晰度	地址
 CCTV1	央视频道	1	48.1	3896.1	3769.2	0.00	0	1050	393216	hls	-	http://114.241.110.29:85/tsfile/live/1/1001_1.m3u8?key=txiptv
 CCTV1	央视频道	2	40.8	3069.6	3192.2	0.00	0	1235	393216	hls	-	http://114.241.104.138:85/tsfile/live/1/1001_1.m3u8?key=txiptv
@@ -42,10 +42,10 @@ CCTV8	央视频道	3	39.2	2653.7	4447.9	0.00	0	1221	393216	hls	-	http://114.241.
 CCTV8	央视频道	4	34.9	2400.3	3930.3	0.00	0	1168	344064	hls	-	http://106.115.27.246:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8	央视频道	5	18.5	1500.9	1405.0	0.33	1	1257	393216	hls	-	http://101.66.199.59:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV9	央视频道	1	48.0	3383.9	3436.6	0.00	0	1172	393216	hls	-	http://101.66.199.59:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV9	央视频道	2	43.9	3418.8	3442.2	0.00	0	1152	393216	hls	-	http://106.115.27.64:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV9	央视频道	3	42.3	3246.3	3293.7	0.00	0	1220	393216	hls	-	http://114.241.104.138:85/tsfile/live/9/1009_1.m3u8?key=txiptv
-CCTV9	央视频道	4	22.5	680.0	3355.8	1.49	0	1176	393216	hls	-	http://36.36.200.197:44330/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV9	央视频道	5	14.7	1257.4	1285.8	0.41	1	1900	393216	hls	-	http://1.198.67.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV9	央视频道	2	44.3	3495.8	3530.0	0.00	0	884	393216	hls	-	http://114.241.110.29:85/tsfile/live/9/1009_1.m3u8?key=txiptv
+CCTV9	央视频道	3	43.9	3418.8	3442.2	0.00	0	1152	393216	hls	-	http://106.115.27.64:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV9	央视频道	4	42.3	3246.3	3293.7	0.00	0	1220	393216	hls	-	http://114.241.104.138:85/tsfile/live/9/1009_1.m3u8?key=txiptv
+CCTV9	央视频道	5	22.5	680.0	3355.8	1.49	0	1176	393216	hls	-	http://36.36.200.197:44330/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV10	央视频道	1	49.6	4059.4	3860.9	0.00	0	1033	393216	hls	-	http://114.241.110.29:85/tsfile/live/10/1010_1.m3u8?key=txiptv
 CCTV10	央视频道	2	46.8	3298.3	3373.3	0.00	0	1164	393216	hls	-	http://101.66.199.59:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV10	央视频道	3	46.2	1563.4	3315.2	1.24	0	1472	393216	hls	-	http://36.36.200.197:44330/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -61,11 +61,11 @@ CCTV12	央视频道	2	48.8	3978.6	3816.3	0.00	0	1034	393216	hls	-	http://114.241
 CCTV12	央视频道	3	39.2	2907.3	4386.5	0.00	0	1220	393216	hls	-	http://114.241.104.138:85/tsfile/live/12/1012_1.m3u8?key=txiptv
 CCTV12	央视频道	4	20.5	1276.5	1276.7	0.92	1	3613	393216	hls	-	http://106.115.27.246:9901/tsfile/live/faacts/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12	央视频道	5	16.6	807.5	909.6	0.27	0	2702	360448	hls	-	http://1.198.67.138:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13	央视频道	1	92.0	131072.0	131072.0	0.00	0	9324	16384	hls	-	http://49.234.31.101:7316/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13	央视频道	2	48.0	3905.2	3774.3	0.00	0	1113	393216	hls	-	http://114.241.110.29:85/tsfile/live/13/1013_1.m3u8?key=txiptv
-CCTV13	央视频道	3	39.1	2894.7	4283.9	0.00	0	1223	393216	hls	-	http://114.241.104.138:85/tsfile/live/13/1013_1.m3u8?key=txiptv
-CCTV13	央视频道	4	31.4	756.9	812.4	0.18	0	1024	311296	hls	-	http://120.196.235.42:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13	央视频道	5	26.8	1661.0	1911.3	0.07	0	1524	393216	hls	-	http://101.66.199.59:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV13	央视频道	1	93.3	3548.9	3552.7	0.00	0	1190	393216	hls	-	http://36.36.200.197:44330/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV13	央视频道	2	92.0	131072.0	131072.0	0.00	0	9324	16384	hls	-	http://49.234.31.101:7316/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV13	央视频道	3	48.0	3905.2	3774.3	0.00	0	1113	393216	hls	-	http://114.241.110.29:85/tsfile/live/13/1013_1.m3u8?key=txiptv
+CCTV13	央视频道	4	39.1	2894.7	4283.9	0.00	0	1223	393216	hls	-	http://114.241.104.138:85/tsfile/live/13/1013_1.m3u8?key=txiptv
+CCTV13	央视频道	5	31.4	756.9	812.4	0.18	0	1024	311296	hls	-	http://120.196.235.42:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV14	央视频道	1	48.1	3906.7	3815.5	0.00	0	1059	393216	hls	-	http://114.241.110.29:85/tsfile/live/14/1014_1.m3u8?key=txiptv
 CCTV14	央视频道	2	41.8	3189.2	3300.0	0.00	0	1222	393216	hls	-	http://114.241.104.138:85/tsfile/live/14/1014_1.m3u8?key=txiptv
 CCTV14	央视频道	3	23.7	1283.4	1298.7	0.09	0	1227	393216	hls	-	http://120.196.235.42:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -171,15 +171,15 @@ CCTV17	央视频道	4	11.5	57.8	110.3	0.28	0	8662	49152	hls	-	http://106.115.27.
 黑龙江卫视	卫视频道	4	11.7	972.0	963.3	0.52	3	2259	393216	hls	-	http://1.198.67.138:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视	卫视频道	5	10.6	25.7	63.5	0.85	0	1601	49152	hls	-	http://106.115.27.64:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林卫视	卫视频道	1	48.5	3896.9	3769.5	0.00	0	1048	393216	hls	-	http://114.241.110.29:85/tsfile/live/47/1047_1.m3u8?key=txiptv
-吉林卫视	卫视频道	2	46.7	1503.3	1658.9	0.46	0	1197	393216	hls	-	http://101.66.199.59:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-吉林卫视	卫视频道	3	41.8	3184.8	3268.9	0.00	0	1214	393216	hls	-	http://114.241.104.138:85/tsfile/live/47/1047_1.m3u8?key=txiptv
-吉林卫视	卫视频道	4	16.1	209.1	418.2	0.00	0	7665	32768	hls	-	http://49.234.31.101:7316/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
-吉林卫视	卫视频道	5	13.9	205.4	231.7	0.31	0	1136	98304	hls	-	http://61.136.172.236:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+吉林卫视	卫视频道	2	46.9	3417.9	3461.6	0.00	0	1218	393216	hls	-	http://36.36.200.197:44330/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+吉林卫视	卫视频道	3	46.7	1503.3	1658.9	0.46	0	1197	393216	hls	-	http://101.66.199.59:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+吉林卫视	卫视频道	4	41.8	3184.8	3268.9	0.00	0	1214	393216	hls	-	http://114.241.104.138:85/tsfile/live/47/1047_1.m3u8?key=txiptv
+吉林卫视	卫视频道	5	16.1	209.1	418.2	0.00	0	7665	32768	hls	-	http://49.234.31.101:7316/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
 江西卫视	卫视频道	1	92.6	131072.0	131072.0	0.00	0	7966	16384	hls	-	http://1.198.67.138:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 江西卫视	卫视频道	2	64.6	2058.8	3957.1	0.79	0	1003	393216	hls	-	http://36.36.200.197:44330/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
-江西卫视	卫视频道	3	41.3	3133.1	3227.4	0.00	0	1217	393216	hls	-	http://114.241.104.138:85/tsfile/live/37/1037_1.m3u8?key=txiptv
-江西卫视	卫视频道	4	19.0	1663.8	2106.0	0.47	1	1222	393216	hls	-	http://120.196.235.42:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
-江西卫视	卫视频道	5	15.5	479.9	501.2	0.16	0	3674	180224	hls	-	http://106.115.27.64:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+江西卫视	卫视频道	3	54.8	4547.6	4503.7	0.00	0	877	393216	hls	-	http://114.241.110.29:85/tsfile/live/37/1037_1.m3u8?key=txiptv
+江西卫视	卫视频道	4	41.3	3133.1	3227.4	0.00	0	1217	393216	hls	-	http://114.241.104.138:85/tsfile/live/37/1037_1.m3u8?key=txiptv
+江西卫视	卫视频道	5	27.7	2214.7	2188.5	0.15	0	1185	393216	hls	-	http://1.198.67.218:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视	卫视频道	1	91.5	131072.0	131072.0	0.00	0	6703	16384	hls	-	http://49.234.31.101:7316/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视	卫视频道	2	20.1	634.9	737.3	0.61	1	1707	294912	hls	-	http://120.196.235.42:9901/tsfile/live/1083_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视	卫视频道	3	19.2	1160.1	1239.5	0.25	0	1350	393216	hls	-	http://1.198.67.138:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
